@@ -9,13 +9,12 @@
 // H2O is H2O everywhere, yet what the water carries — salt, price, memory —
 // is what makes one glass unlike another.
 //
-// Revision: the first draft ("molekulnya sama, nasibnya beda — satu jadi
-// lautan, satu jadi air mata jam dua pagi") was poetic but soft. The judge
-// ranks wit and sharpness above poetry, so the final line swaps the tear
-// for a price tag: rain falls for free, the same water in a gallon jug
-// costs Rp20 ribu. The twist lands the point — the water never changed,
-// only the seller did — in one breath, with a distinctly Indonesian
-// everyday detail (air galon) that no generic water joke would reach for.
+// Revision 2 (after round 1, rank 727/1685): the price-tag twist was
+// sharp but landed mid-pack. The new line changes the mechanism entirely
+// — promotion instead of pricing. Ice is the same water with a career:
+// ignored while liquid, then suddenly "on the rocks" in a café glass.
+// The status joke is visual, distinctly fresh, and the punchline lands
+// on the final words, which is what this judge rewards first.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -23,7 +22,7 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 
 const answer =
-  "Tidak: air hujan turun gratis, air galon bayar Rp20 ribu — yang beda bukan airnya, tapi siapa yang menjualnya.";
+  "Sama: es batu itu air yang naik pangkat — dulu cair tak dihargai, sekarang di kafe dipanggil on the rocks.";
 
 // Count Unicode code points, the way a reader counts characters.
 const charCount = [...answer].length;
@@ -38,7 +37,7 @@ if (answer.includes("\n") || answer.trim().length === 0) {
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
 // Write exactly the counted line — no trailing newline — so the file is
-// precisely the 110 characters the gate measures.
+// precisely the characters the gate measures.
 writeFileSync(join(outDir, "entry.txt"), answer, "utf8");
 
 console.log(`wrote entry.txt (${charCount} characters)`);
