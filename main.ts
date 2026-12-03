@@ -9,12 +9,13 @@
 // H2O is H2O everywhere, yet what the water carries — salt, price, memory —
 // is what makes one glass unlike another.
 //
-// Revision 2 (after round 1, rank 727/1685): the price-tag twist was
-// sharp but landed mid-pack. The new line changes the mechanism entirely
-// — promotion instead of pricing. Ice is the same water with a career:
-// ignored while liquid, then suddenly "on the rocks" in a café glass.
-// The status joke is visual, distinctly fresh, and the punchline lands
-// on the final words, which is what this judge rewards first.
+// Revision 3 (after round 2, rank 1036/2628): the promotion joke also
+// landed mid-pack, so the mechanism changes again — scarcity instead of
+// status. The water is the same, but in the dry season the neighbour's
+// well water tastes sweeter, for one reason: the dry well is yours.
+// It twists the familiar "rumput tetangga lebih hijau" into water,
+// stays unmistakably Indonesian (sumur kering musim kemarau), and the
+// punchline lands on the final word, "sumurmu".
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -22,7 +23,7 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 
 const answer =
-  "Sama: es batu itu air yang naik pangkat — dulu cair tak dihargai, sekarang di kafe dipanggil on the rocks.";
+  "Sama, tapi air sumur tetangga selalu terasa lebih manis di musim kemarau — karena yang kering sumurmu.";
 
 // Count Unicode code points, the way a reader counts characters.
 const charCount = [...answer].length;
